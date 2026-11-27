@@ -1,7 +1,7 @@
 [submodule "tt-multiplexer"]
 	path = tt-multiplexer
-	url = https://github.com/opilitethesmartdev/tt-multiplexer-sram-v2
-	branch = main
+	url = https://github.com/hexa3/tt-multiplexer-sram-v2
+	branch = fix/sram-power-shorts
 [submodule "tt"]
 	path = tt
 	url = https://github.com/TinyTapeout/tt-support-tools
